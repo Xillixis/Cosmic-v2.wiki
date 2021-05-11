@@ -5,6 +5,7 @@
 <pre><code>sudo mysql_secure_installation</code></pre>
 <h3>Step 3 — MariaDB Configuration</h3>
 <pre><code>sudo mariadb</code></pre>
+<pre><code>GRANT ALL ON *.* TO 'root'@'localhost' IDENTIFIED BY 'root' WITH GRANT OPTION;</code></pre>
 <pre><code>GRANT ALL ON *.* TO 'root'@'IP' IDENTIFIED BY 'PASSWORD' WITH GRANT OPTION;</code></pre>
 <pre><code>FLUSH PRIVILEGES;</code></pre>
 <pre><code>exit;</code></pre>
@@ -80,6 +81,7 @@ server
 <pre><code>sudo chmod 777 App</code></pre>
 <pre><code>sudo chmod 777 public</code></pre>
 <pre><code>sudo chmod 777 public/tmp</code></pre>
+<pre><code>sudo chmod 777 public/tmp/1aff360c13b13c1319283015b68b6624.cache</code></pre>
 <h3>Step 8 — Installing Composer</h3>
 <pre><code>sudo apt install git</code></pre>
 <pre><code>cd ~</code></pre>
